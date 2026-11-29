@@ -4,13 +4,11 @@ EXAME. **A.I. Fórum Brasil 2025**. [S. l.]: Exame, 5 jun. 2025. 1 vídeo (2h 56
 # Transcript
 ## Estratégia de IA Aberta e Híbrida [32:01](https://youtu.be/DWJm1mH8z0M?t=1921)
 
-A adoção de uma estratégia de IA aberta e híbrida deixou de ser apenas uma tendência teórica e atingiu um nível de maturidade essencial para aplicação prática nas empresas.
+**Todos vocês viram quando acontece um lançamento de um modelo de uma IA nova que ninguém esperava numa sexta-feira, numa segunda-feira, o mercado de tecnologia caiu um meio trilhão de dólares. Por quê? Porque a essa IA trazia um conceito de gastar muito menos tempo de processamento, muito menos infraestrutura e a gente disponibilizou o Deepseek dentro da plataforma watsonx na segunda-feira.** 
 
-Todos vocês viram quando acontece um lançamento de um modelo de uma IA nova que ninguém esperava numa sexta-feira, numa segunda-feira, o mercado de tecnologia caiu um meio trilhão de dólares. Por quê? Porque a essa IA trazia um conceito de gastar muito menos tempo de processamento, muito menos infraestrutura e a gente disponibilizou o Deepseek dentro da plataforma watsonx na segunda-feira. 
+**E o que que isso aqui traz de vantagem? Não é usar o Deepseek, usar o Mistral, usar o Hugging Face, usar o llama da Google, usar o Granite da IBM. É você ter a opção de usar qualquer um deles baseado no que você precisa. Não é uma escolha de modelos que você entrou, porque hoje ele era hiper eficiente, era o melhor que existia, mas talvez nessa sexta-feira apareça o novo.** 
 
-E o que que isso aqui traz de vantagem? Não é usar o Deepseek, usar o Mistral, usar o Hugging Face, usar o llama da Google, usar o Granite da IBM. É você ter a opção de usar qualquer um deles baseado no que você precisa. Não é uma escolha de modelos que você entrou, porque hoje ele era hiper eficiente, era o melhor que existia, mas talvez nessa sexta-feira apareça o novo. 
-
-E eu brinco você tem duas certezas na vida, né? Um dia não estaremos mais aqui nessa terra. O segundo é que vai ser uma lançada um IA essa semana, né? Então a gente tem que estar aberto, atento, mas trazer toda essa inovação, todo esse vanguardismo para dentro das empresas e mantendo a mesma solidez de governança eh e condições de usá-la de uma forma segura. 
+**E eu brinco você tem duas certezas na vida, né? Um dia não estaremos mais aqui nessa terra. O segundo é que vai ser uma lançada um IA essa semana, né? Então a gente tem que estar aberto, atento, mas trazer toda essa inovação, todo esse vanguardismo para dentro das empresas e mantendo a mesma solidez de governança eh e condições de usá-la de uma forma segura.** 
 
 E aqui a gente vê alguns estudos que mostram isso aqui funcionando de um jeito diferente. O retorno de quem usa plataformas abertas e tem essa opção de evolução é é três vezes maior, segundo os nossos últimos estudos, a gente vê claramente essa tendência tomando conta de quase todas as discussões dentro das empresas. E aí, além de ser aberta, de você poder usar o modelo que for mais conveniente, mais eficaz, mais barato, cada um define qual é o adjetivo ou predicado que faz mais sentido pra empresa naquele momento, vem uma discussão de ser uma IA híbrida. 
 
@@ -626,9 +624,12 @@ Eu tenho o prazer de chamar aqui ao palco o Renan e o Dante, professores da Sing
 			- **Atingiu maturidade prática**
 				- Tecnologia estável, segura e confiável.
 				- Gera resultados reais em operações, produtos e atendimento.
-
-
-
+		* **O impacto de inovações inesperadas**
+			* Novas IAs mais eficientes (menos processamento e infraestrutura) abalam o mercado de tecnologia.
+				* Exemplo: DeepSeek
+			* Mostra que o setor muda rápido e que eficiência e redução de custos são prioridades.
+	
+	
 	4. O Compromisso com a Governança e Transparência da IA [35:20](https://youtu.be/DWJm1mH8z0M?t=2120)
 ## Agentes de IA (AI Agents & Multi-Agents)
 
