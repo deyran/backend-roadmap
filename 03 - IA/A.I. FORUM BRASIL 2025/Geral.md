@@ -5,13 +5,11 @@ EXAME. **A.I. Fórum Brasil 2025**. [S. l.]: Exame, 5 jun. 2025. 1 vídeo (2h 56
 
 ## A ascensão dos Agentes de IA. [30:16](https://youtu.be/DWJm1mH8z0M?t=1816)
 
-E aqui entram, né, o assunto do momento, os agentes de A. os agentes GA de fato tão tomando uma
-
-00:30:22 proporção, né, e um palco dentro da discussão de a dentro das empresas, eh, de uma forma muito rápida. E por quê? Porque é diferente quando a gente falava de IA como um todo, que tinha que ter uma curadoria complexa, que tinha que ter uma estrutura muito sofisticada para essa discussão e ela foi fundamental para chegarmos até agora. Agora, quando você chega num agente GA, a gente tá dizendo que você qualquer pessoa consiga montar um agente com nenhum código ou pouco código, low code, no code, integrando diversos sistemas
-
-00:30:56 corporativos de dentro da empresa, de outros componentes, SAS ou outros serviços como um todo, de uma forma muito mais simples, de forma que você distribua e democratize de fato o uso de ar em escala dentro das empresas. E aqui a gente fez um anúncio o mês passado durante um evento nosso, o Think, né, o o Watson Orchestrate. a gente consegue criar agentes corporativos dentro das empresas para negócios, menos de 5 minutos, conectando já 150 fontes, né, desde um SAP, um CF sinal, um sales Force e diversas centenas, na verdade, de outros agentes
-
-00:31:34 já todos pré-construídos ou os clientes podendo desenvolver os seus próprios conectores e a gente orquestrando, garantindo rastreabilidade, segurança e governança dentro dos agentes. A gente vai falar bastante sobre isso aqui ao longo do evento, mas esses agentes já préconstruídos aceleram demais a possibilidades e os retornos do que que pode ser feito aqui como um todo. 
+- Os **agentes de IA** são o "assunto do momento" e estão ganhando proporção e espaço rapidamente nas discussões dentro das empresas.
+- Diferentemente de quando se falava da **IA como um todo** — que exigia uma **curadoria complexa** e uma **estrutura muito sofisticada** —, essa base anterior foi fundamental para chegarmos até o momento atual.
+- **Agora, com os agentes de IA**, qualquer pessoa consegue montar um agente com **nenhum código ou pouco código** (_low code_, _no code_) — integrando diversos sistemas corporativos, componentes, _SaaS_ ou outros serviços de forma muito mais simples —, o que **distribui e democratiza o uso de IA em escala** dentro das empresas.
+- Com o **IBM Watsonx Orchestrate**, anunciado no evento **Think**, é possível criar **agentes corporativos** para negócios em **menos de 5 minutos**, conectando-os a **150 fontes** (como SAP e Salesforce) e centenas de agentes já pré-construídos, ou os **clientes podendo desenvolver os seus próprios conectores**, enquanto a plataforma orquestra e garante **rastreabilidade, segurança e governança**.
+- Os **agentes já pré-construídos** aceleram muito as **possibilidades e os retornos** do que pode ser feito, tema que será bastante abordado ao longo do evento.
 ## Estratégia de IA Aberta e Híbrida [32:01](https://youtu.be/DWJm1mH8z0M?t=1921)
 
 Depois a gente vem por uma questão que a gente também já discutiu há algum tempo, mas agora eu acho que chegou o momento de maturidade dessa discussão,
@@ -610,9 +608,25 @@ Eu tenho o prazer de chamar aqui ao palco o Renan e o Dante, professores da Sing
 				- **Uso Complementar (Não Excludente)**: A maturidade da IA corporativa não dita a escolha de apenas uma tecnologia, mas sim a coexistência sinérgica entre modelos amplos e específicos.
 				- **Escala Corporativa Eficiente**: O objetivo estratégico é disponibilizar o modelo tecnicamente adequado para cada necessidade, aplicação e perfil de usuário.
 				- **Enriquecimento Financeiro**: Adaptar SLMs para tarefas rotineiras otimiza drasticamente os custos computacionais de inferência, reservando o uso de LLMs dispendiosos apenas para demandas que exigem raciocínio complexo.
-	2. A ascensão dos Agentes de IA [30:16](https://youtu.be/DWJm1mH8z0M?t=1816)
-	3. Estratégia de IA Aberta e Híbrida [32:01](https://youtu.be/DWJm1mH8z0M?t=1921)
-	4. O Compromisso com a Governança e Transparência da IA [35:20](https://youtu.be/DWJm1mH8z0M?t=2120)
+	2. **A ascensão dos Agentes de IA** [30:16](https://youtu.be/DWJm1mH8z0M?t=1816)
+		- Assunto do momento nas discussões corporativas.
+		- Rápida adoção e ganho de espaço
+		- **Evolução da IA nas Empresas**
+			- **Passado**
+				- Exigia curadoria complexa.
+				- Demandava estrutura altamente sofisticada.
+				- Base fundamental altamente sofisticada.
+			- **Presente**
+				- Simplificação na criação e integração.
+				- Uso de abordagens *No-Code* e *Low-Code*.
+				- Qualquer pessoa pode montar um agente.
+		- **Impacto Estratégico nos Negócios**
+			- **Integração**: Conexão simplificada entre sistemas corporativos, componentes, SaaS e outros serviços.
+			- **Democratização em escala**: Distribuição ampla do uso de IA por toda a organização.
+			- **Orquestração e Confiança:** Garantia de rastreabilidade, segurança e governança dentro dos agentes.
+	
+	1. Estratégia de IA Aberta e Híbrida [32:01](https://youtu.be/DWJm1mH8z0M?t=1921)
+	2. O Compromisso com a Governança e Transparência da IA [35:20](https://youtu.be/DWJm1mH8z0M?t=2120)
 ## Agentes de IA (AI Agents & Multi-Agents)
 
 - **Conceito & Função principal**
