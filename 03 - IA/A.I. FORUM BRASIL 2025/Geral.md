@@ -2,29 +2,19 @@
 
 EXAME. **A.I. Fórum Brasil 2025**. [S. l.]: Exame, 5 jun. 2025. 1 vídeo (2h 56m). Disponível em: [https://www.youtube.com/watch?v=DWJm1mH8z0M](https://www.youtube.com/watch?v=DWJm1mH8z0M). Acesso em: 15 set. 2026.
 # Transcript
-
-## A ascensão dos Agentes de IA. [30:16](https://youtu.be/DWJm1mH8z0M?t=1816)
-
-- Os **agentes de IA** são o "assunto do momento" e estão ganhando proporção e espaço rapidamente nas discussões dentro das empresas.
-- Diferentemente de quando se falava da **IA como um todo** — que exigia uma **curadoria complexa** e uma **estrutura muito sofisticada** —, essa base anterior foi fundamental para chegarmos até o momento atual.
-- **Agora, com os agentes de IA**, qualquer pessoa consegue montar um agente com **nenhum código ou pouco código** (_low code_, _no code_) — integrando diversos sistemas corporativos, componentes, _SaaS_ ou outros serviços de forma muito mais simples —, o que **distribui e democratiza o uso de IA em escala** dentro das empresas.
-- Com o **IBM Watsonx Orchestrate**, anunciado no evento **Think**, é possível criar **agentes corporativos** para negócios em **menos de 5 minutos**, conectando-os a **150 fontes** (como SAP e Salesforce) e centenas de agentes já pré-construídos, ou os **clientes podendo desenvolver os seus próprios conectores**, enquanto a plataforma orquestra e garante **rastreabilidade, segurança e governança**.
-- Os **agentes já pré-construídos** aceleram muito as **possibilidades e os retornos** do que pode ser feito, tema que será bastante abordado ao longo do evento.
 ## Estratégia de IA Aberta e Híbrida [32:01](https://youtu.be/DWJm1mH8z0M?t=1921)
 
-Depois a gente vem por uma questão que a gente também já discutiu há algum tempo, mas agora eu acho que chegou o momento de maturidade dessa discussão,
+Depois a gente vem por uma questão que a gente também já discutiu há algum tempo, mas agora eu acho que chegou o momento de maturidade dessa discussão, que é uma estratégia de a aberta e híbrida. 
 
-00:32:08 que é uma estratégia de a aberta e híbrida. Todos vocês viram quando acontece um lançamento de um modelo de uma IA nova que ninguém esperava numa sexta-feira, numa segunda-feira, o mercado de tecnologia caiu um meio trilhão de dólares. Por quê? Porque a SEA trazia um conceito de gastar muito menos tempo de processamento, muito menos infraestrutura e a gente disponibilizou o Deepsic dentro da plataforma Watson X na segunda-feira. E o que que isso aqui traz de vantagem? Não é usar o Dipsic, usar o o Mistr, usar o Hangen Face, usar
+Todos vocês viram quando acontece um lançamento de um modelo de uma IA nova que ninguém esperava numa sexta-feira, numa segunda-feira, o mercado de tecnologia caiu um meio trilhão de dólares. Por quê? Porque a essa IA trazia um conceito de gastar muito menos tempo de processamento, muito menos infraestrutura e a gente disponibilizou o Deepseek dentro da plataforma watsonx na segunda-feira. 
 
-00:32:45 o lama da Google, usar o granite da IBM. É você ter a opção de usar qualquer um deles baseado no que você precisa. Não é uma escolha de modelos que você entrou, porque hoje ele era hiper eficiente, era o melhor que existia, mas talvez nessa sexta-feira apareça o novo. E eu brinco você tem duas certezas na vida, né? Um dia não estaremos mais aqui nessa terra. O segundo é que vai ser uma lançada um EA essa semana, né? Então a gente tem que estar aberto, atento, mas trazer toda essa inovação, todo esse vanguardismo para dentro das empresas e
+E o que que isso aqui traz de vantagem? Não é usar o Deepseek, usar o Mistral, usar o Hugging Face, usar o llama da Google, usar o Granite da IBM. É você ter a opção de usar qualquer um deles baseado no que você precisa. Não é uma escolha de modelos que você entrou, porque hoje ele era hiper eficiente, era o melhor que existia, mas talvez nessa sexta-feira apareça o novo. 
 
-00:33:23 mantendo a mesma solidez de governança eh e condições de usá-la de uma forma segura. E aqui a gente vê alguns estudos que mostram isso aqui funcionando de um jeito diferente. O retorno de quem usa plataformas abertas e tem essa opção de evolução é é três vezes maior, segundo os nossos últimos estudos, a gente vê claramente essa tendência tomando conta de quase todas as discussões dentro das empresas. E aí, além de ser aberta, de você poder usar o modelo que for mais conveniente, mais eficaz, mais barato, cada um define qual é o adjetivo ou
+E eu brinco você tem duas certezas na vida, né? Um dia não estaremos mais aqui nessa terra. O segundo é que vai ser uma lançada um IA essa semana, né? Então a gente tem que estar aberto, atento, mas trazer toda essa inovação, todo esse vanguardismo para dentro das empresas e mantendo a mesma solidez de governança eh e condições de usá-la de uma forma segura. 
 
-00:34:00 predicado que faz mais sentido pra empresa naquele momento, vem uma discussão de ser uma IA híbrida. E por que uma IA híbrida? Porque a gente tá vendo aplicações podendo ser desenvolvidas em diversos aspectos. Pode ser num ed computing, que é a computação de borda, perto da onde o dado tá sendo criado, baixíssima latência, pode ser dentro do seu celular, pode ser em uma nuvem, em várias nuvens, que agora já tá começando regulamentação dentro de vários setores, obrigando a setores regulados a terem contingências e nuvens
+E aqui a gente vê alguns estudos que mostram isso aqui funcionando de um jeito diferente. O retorno de quem usa plataformas abertas e tem essa opção de evolução é é três vezes maior, segundo os nossos últimos estudos, a gente vê claramente essa tendência tomando conta de quase todas as discussões dentro das empresas. E aí, além de ser aberta, de você poder usar o modelo que for mais conveniente, mais eficaz, mais barato, cada um define qual é o adjetivo ou predicado que faz mais sentido pra empresa naquele momento, vem uma discussão de ser uma IA híbrida. 
 
-00:34:35 distintas. pode ser entre nuvem e o ambiente on premises e que vocês têm, porque a discussão dos dados, talvez o ponto mais importante aqui nesses conceitos aqui como um todo, a A se alimenta de dado, então ela tem que estar perto dessa discussão porque senão é muito mais complexo essa gestão e os dados estão espalhados em vários ambientes, em várias plataformas como um todo. Então, de novo, ter o poder de escolha, o não locking, para que vocês possam evoluir e possam tirar proveito de fato do melhor. A característica de
-
-00:35:07 ser híbrida e aberta é absolutamente fundamental. 
+E por que uma IA híbrida? Porque a gente tá vendo aplicações podendo ser desenvolvidas em diversos aspectos. Pode ser num edge computing, que é a computação de borda, perto da onde o dado tá sendo criado, baixíssima latência, pode ser dentro do seu celular, pode ser em uma nuvem, em várias nuvens, que agora já tá começando regulamentação dentro de vários setores, obrigando a setores regulados a terem contingências e nuvens distintas. pode ser entre nuvem e o ambiente on-premises e que vocês têm, porque a discussão dos dados, talvez o ponto mais importante aqui nesses conceitos aqui como um todo, a IA se alimenta de dado, então ela tem que estar perto dessa discussão porque senão é muito mais complexo essa gestão e os dados estão espalhados em vários ambientes, em várias plataformas como um todo. Então, de novo, ter o poder de escolha, o não locking, para que vocês possam evoluir e possam tirar proveito de fato do melhor. A característica de ser híbrida e aberta é absolutamente fundamental. 
 ## O Compromisso com a Governança e Transparência da IA [35:20](https://youtu.be/DWJm1mH8z0M?t=2120)
 
 E um tema que a gente também vem trabalhando alguns, possivelmente uns três ou 4 anos, mas eram mais tendências, agora a gente já vê com uma mudança, é a discussão de como já e há, mas de forma que tenha governança e transparência. O começo dessa discussão era sobre dilemas éticos, era sobre regulamentação, era sobre como botar arcabolsos que orientassem o uso da IA. Agora que ganha uma determinada escala, a gente vai para um outro patamar, que é um patamar que na hora que você tem
@@ -624,9 +614,8 @@ Eu tenho o prazer de chamar aqui ao palco o Renan e o Dante, professores da Sing
 			- **Integração**: Conexão simplificada entre sistemas corporativos, componentes, SaaS e outros serviços.
 			- **Democratização em escala**: Distribuição ampla do uso de IA por toda a organização.
 			- **Orquestração e Confiança:** Garantia de rastreabilidade, segurança e governança dentro dos agentes.
-	
-	1. Estratégia de IA Aberta e Híbrida [32:01](https://youtu.be/DWJm1mH8z0M?t=1921)
-	2. O Compromisso com a Governança e Transparência da IA [35:20](https://youtu.be/DWJm1mH8z0M?t=2120)
+	3. Estratégia de IA Aberta e Híbrida [32:01](https://youtu.be/DWJm1mH8z0M?t=1921)
+	4. O Compromisso com a Governança e Transparência da IA [35:20](https://youtu.be/DWJm1mH8z0M?t=2120)
 ## Agentes de IA (AI Agents & Multi-Agents)
 
 - **Conceito & Função principal**
