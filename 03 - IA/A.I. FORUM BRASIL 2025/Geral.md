@@ -4,7 +4,7 @@ EXAME. **A.I. Fórum Brasil 2025**. [S. l.]: Exame, 5 jun. 2025. 1 vídeo (2h 56
 # Transcript
 ## Estratégia de IA Aberta e Híbrida [32:01](https://youtu.be/DWJm1mH8z0M?t=1921)
 
-Depois a gente vem por uma questão que a gente também já discutiu há algum tempo, mas agora eu acho que chegou o momento de maturidade dessa discussão, que é uma estratégia de a aberta e híbrida. 
+A adoção de uma estratégia de IA aberta e híbrida deixou de ser apenas uma tendência teórica e atingiu um nível de maturidade essencial para aplicação prática nas empresas.
 
 Todos vocês viram quando acontece um lançamento de um modelo de uma IA nova que ninguém esperava numa sexta-feira, numa segunda-feira, o mercado de tecnologia caiu um meio trilhão de dólares. Por quê? Porque a essa IA trazia um conceito de gastar muito menos tempo de processamento, muito menos infraestrutura e a gente disponibilizou o Deepseek dentro da plataforma watsonx na segunda-feira. 
 
@@ -614,7 +614,21 @@ Eu tenho o prazer de chamar aqui ao palco o Renan e o Dante, professores da Sing
 			- **Integração**: Conexão simplificada entre sistemas corporativos, componentes, SaaS e outros serviços.
 			- **Democratização em escala**: Distribuição ampla do uso de IA por toda a organização.
 			- **Orquestração e Confiança:** Garantia de rastreabilidade, segurança e governança dentro dos agentes.
-	3. Estratégia de IA Aberta e Híbrida [32:01](https://youtu.be/DWJm1mH8z0M?t=1921)
+	3. **Estratégia de IA Aberta e Híbrida** [32:01](https://youtu.be/DWJm1mH8z0M?t=1921)
+		- **Uso de IA no ambiente corporativo**
+			- **Conceito e funcionamento**
+				- Liberdade de escolha (não depende de um único fornecedor).
+				- **IA Aberta:** Modelos de código aberto (adaptáveis e auditáveis).
+				- **IA Híbrida:** Combinação de ambientes (nuvem **e** servidores internos).
+			- **Deixou de ser tendência teórica** 
+				- **Antes:** Restrita a ideias, pesquisas e testes iniciais.
+				- **Hoje:** Realidade consolidada no mercado.
+			- **Atingiu maturidade prática**
+				- Tecnologia estável, segura e confiável.
+				- Gera resultados reais em operações, produtos e atendimento.
+
+
+
 	4. O Compromisso com a Governança e Transparência da IA [35:20](https://youtu.be/DWJm1mH8z0M?t=2120)
 ## Agentes de IA (AI Agents & Multi-Agents)
 
