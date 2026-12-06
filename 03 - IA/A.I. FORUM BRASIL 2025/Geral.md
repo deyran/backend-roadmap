@@ -4,14 +4,6 @@ EXAME. **A.I. Fórum Brasil 2025**. [S. l.]: Exame, 5 jun. 2025. 1 vídeo (2h 56
 # Transcript
 ## Estratégia de IA Aberta e Híbrida [32:01](https://youtu.be/DWJm1mH8z0M?t=1921)
 
-**Todos vocês viram quando acontece um lançamento de um modelo de uma IA nova que ninguém esperava numa sexta-feira, numa segunda-feira, o mercado de tecnologia caiu um meio trilhão de dólares. Por quê? Porque a essa IA trazia um conceito de gastar muito menos tempo de processamento, muito menos infraestrutura e a gente disponibilizou o Deepseek dentro da plataforma watsonx na segunda-feira.** 
-
-**E o que que isso aqui traz de vantagem? Não é usar o Deepseek, usar o Mistral, usar o Hugging Face, usar o llama da Google, usar o Granite da IBM. É você ter a opção de usar qualquer um deles baseado no que você precisa. Não é uma escolha de modelos que você entrou, porque hoje ele era hiper eficiente, era o melhor que existia, mas talvez nessa sexta-feira apareça o novo.** 
-
-**E eu brinco você tem duas certezas na vida, né? Um dia não estaremos mais aqui nessa terra. O segundo é que vai ser uma lançada um IA essa semana, né? Então a gente tem que estar aberto, atento, mas trazer toda essa inovação, todo esse vanguardismo para dentro das empresas e mantendo a mesma solidez de governança eh e condições de usá-la de uma forma segura.** 
-
-E aqui a gente vê alguns estudos que mostram isso aqui funcionando de um jeito diferente. O retorno de quem usa plataformas abertas e tem essa opção de evolução é é três vezes maior, segundo os nossos últimos estudos, a gente vê claramente essa tendência tomando conta de quase todas as discussões dentro das empresas. E aí, além de ser aberta, de você poder usar o modelo que for mais conveniente, mais eficaz, mais barato, cada um define qual é o adjetivo ou predicado que faz mais sentido pra empresa naquele momento, vem uma discussão de ser uma IA híbrida. 
-
 E por que uma IA híbrida? Porque a gente tá vendo aplicações podendo ser desenvolvidas em diversos aspectos. Pode ser num edge computing, que é a computação de borda, perto da onde o dado tá sendo criado, baixíssima latência, pode ser dentro do seu celular, pode ser em uma nuvem, em várias nuvens, que agora já tá começando regulamentação dentro de vários setores, obrigando a setores regulados a terem contingências e nuvens distintas. pode ser entre nuvem e o ambiente on-premises e que vocês têm, porque a discussão dos dados, talvez o ponto mais importante aqui nesses conceitos aqui como um todo, a IA se alimenta de dado, então ela tem que estar perto dessa discussão porque senão é muito mais complexo essa gestão e os dados estão espalhados em vários ambientes, em várias plataformas como um todo. Então, de novo, ter o poder de escolha, o não locking, para que vocês possam evoluir e possam tirar proveito de fato do melhor. A característica de ser híbrida e aberta é absolutamente fundamental. 
 ## O Compromisso com a Governança e Transparência da IA [35:20](https://youtu.be/DWJm1mH8z0M?t=2120)
 
@@ -625,10 +617,28 @@ Eu tenho o prazer de chamar aqui ao palco o Renan e o Dante, professores da Sing
 				- Tecnologia estável, segura e confiável.
 				- Gera resultados reais em operações, produtos e atendimento.
 		* **O impacto de inovações inesperadas**
-			* Novas IAs mais eficientes (menos processamento e infraestrutura) abalam o mercado de tecnologia.
-				* Exemplo: DeepSeek
+			* Novas IAs mais eficientes (menos processamento e infraestrutura) abalam o mercado de tecnologia. Exemplo: DeepSeek
 			* Mostra que o setor muda rápido e que eficiência e redução de custos são prioridades.
-	
+		- **Liberdade de escolha:** 
+			- Não depender de uma única IA específica (ex.: DeepSeek, Mistral, Granite ou Llama).
+			- Escolher o melhor modelo conforme a necessidade de cada tarefa.
+			- Evitar ficar preso a uma tecnologia, já que o líder de hoje pode ser superado na semana seguinte.
+			- Incorporar o vanguardismo tecnológico mantendo governança sólida e segurança no ambiente empresarial.
+		- **IA abertas**
+			- Estudos apontam que empresas que adotam plataformas abertas e flexíveis alcançam um retorno três vezes maior
+			- A adoção de IA Aberta acelera a inovação, escala com eficiência e se adapta às necessidades do negócio - mantendo sua empresa na vanguarda da tecnologia.
+			- Uma abordagem aberta permite que cada negócio escolha a solução mais adequada à sua necessidade atual - seja pela conveniência, eficácia ou menor custo.
+		- **IA híbrida**
+			- Como próximo passo natural para além da abertura - a necessidade de estruturar uma IA híbrida.
+			- **Aplicações de IA híbrida rodam em múltiplos canais**
+				- Edge computing → Computação de borda, com baixa latência.
+				- Smartphones.
+				- Nuvem única e multi-cloud
+				- Servidores locais.
+			- Setores reguladores já enfrentam exigências legais que obrigam a manutenção de contingência em nuvens distintas.
+			- A IA precisa operar perto de onde os dados são gerados para simplificar a gestão das informações distribuídas em diferentes plataformas.
+
+		- **Pesquisar → Plataforma Watsonx**
 	
 	4. O Compromisso com a Governança e Transparência da IA [35:20](https://youtu.be/DWJm1mH8z0M?t=2120)
 ## Agentes de IA (AI Agents & Multi-Agents)
