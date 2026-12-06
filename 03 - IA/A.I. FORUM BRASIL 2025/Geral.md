@@ -2,18 +2,7 @@
 
 EXAME. **A.I. Fórum Brasil 2025**. [S. l.]: Exame, 5 jun. 2025. 1 vídeo (2h 56m). Disponível em: [https://www.youtube.com/watch?v=DWJm1mH8z0M](https://www.youtube.com/watch?v=DWJm1mH8z0M). Acesso em: 15 set. 2026.
 # Transcript
-## Estratégia de IA Aberta e Híbrida [32:01](https://youtu.be/DWJm1mH8z0M?t=1921)
 
-E por que uma IA híbrida? Porque a gente tá vendo aplicações podendo ser desenvolvidas em diversos aspectos. Pode ser num edge computing, que é a computação de borda, perto da onde o dado tá sendo criado, baixíssima latência, pode ser dentro do seu celular, pode ser em uma nuvem, em várias nuvens, que agora já tá começando regulamentação dentro de vários setores, obrigando a setores regulados a terem contingências e nuvens distintas. pode ser entre nuvem e o ambiente on-premises e que vocês têm, porque a discussão dos dados, talvez o ponto mais importante aqui nesses conceitos aqui como um todo, a IA se alimenta de dado, então ela tem que estar perto dessa discussão porque senão é muito mais complexo essa gestão e os dados estão espalhados em vários ambientes, em várias plataformas como um todo. Então, de novo, ter o poder de escolha, o não locking, para que vocês possam evoluir e possam tirar proveito de fato do melhor. A característica de ser híbrida e aberta é absolutamente fundamental. 
-## O Compromisso com a Governança e Transparência da IA [35:20](https://youtu.be/DWJm1mH8z0M?t=2120)
-
-E um tema que a gente também vem trabalhando alguns, possivelmente uns três ou 4 anos, mas eram mais tendências, agora a gente já vê com uma mudança, é a discussão de como já e há, mas de forma que tenha governança e transparência. O começo dessa discussão era sobre dilemas éticos, era sobre regulamentação, era sobre como botar arcabolsos que orientassem o uso da IA. Agora que ganha uma determinada escala, a gente vai para um outro patamar, que é um patamar que na hora que você tem
-
-00:35:48 diversos agentes trabalhando, o que que cada um tá fazendo? E quando a gente cria agentes, todo mundo tem na cabeça o agente fazendo exatamente o que ele foi programado para fazer. E a gente esquece que tem um pessoal que usa e tenta fazer de um jeito diferente. Então, de repente tem uma gente que cuida de RH e pode ter um prompt injection, muito técnico, mas no final do dia é manda um comando que ele vai processar, mas não deveria. Era o que acontecia com os bancos de dados quando começou a os aplicativos de internet, de
-
-00:36:28 fato. Eh, aqui acontece a mesma coisa. Então, como a gente organiza, como a gente detecta, como a gente vê exatamente como cada uma dessas inteligências artificiais são trabalhando, como é que a gente cria uma plataforma de governança, porque se à medida que as empresas começam a adotar cada vez mais e a hora que tem um problema, você tem que ter uma plataforma para resolver e restabelecer rapidamente a disponibilidade. não tem opção de falar, ó, segura, passar dois, duas semanas, volta quando tá tudo baseado em cima de plataformas de Ajú.
-
-00:37:02 Então, a gente tá indo para uma outra demanda. A governança, a transparência se soma à discussões de regulamentação e as discussões éticas, mas agora claramente com uma demanda de negócio, uma demanda clara de para ter escala tem que ter governança como um todo. Isso aqui é um teaser do que que a gente vai discutir hoje. 
 ## Outros
 
 Eu tenho o prazer de chamar aqui ao palco o Renan e o Dante, professores da Singularity University, dois expoentes aqui dessas discussões de aqui junto com a gente no mercado como um todo. Meus amigos, bem-vindo ao
@@ -638,9 +627,22 @@ Eu tenho o prazer de chamar aqui ao palco o Renan e o Dante, professores da Sing
 			- Setores reguladores já enfrentam exigências legais que obrigam a manutenção de contingência em nuvens distintas.
 			- A IA precisa operar perto de onde os dados são gerados para simplificar a gestão das informações distribuídas em diferentes plataformas.
 
-		- **Pesquisar → Plataforma Watsonx**
-	
-	4. O Compromisso com a Governança e Transparência da IA [35:20](https://youtu.be/DWJm1mH8z0M?t=2120)
+		- **Pesquisar → Plataforma Watsonx**	
+	4. **O Compromisso com a Governança e Transparência da IA [35:11](https://youtu.be/DWJm1mH8z0M?t=2111)**
+		- **Evolução do cenário**
+			- **3-4 anos atrás**: Tendência teórica focada apenas em ética, dilemas e regulamentação.
+			- **Hoje**: Mudança real e demanda prática de negócio para viabilizar a escala.
+		- **O novo desafio: Múltiplos Agentes**
+			- **Visibilidade**: Necessidade de saber exatamente o que cada agente está executando.
+			- **Quebra de expectativa**: Agentes não seguem apenas o que foi programado se houver interferência externa.
+		- **Riscos e Vulnerabilidade**
+			- **Mau uso / Ataques**: Pessoas explorando falhas (Ex.: Prompt Injection em um agente de RH).
+			- Era o que acontecia nos banco de dados no início da internet.
+		- **Solução: Plataformas de governança**
+			- **Observabilidade**: Organizar, detectar e monitorar ações em tempo real.
+			- **Resiliência**: Capacidade de resolver falhas e restabelecer a operação rapidamente.
+			- **Criticidade**: Operações atuais dependem de IA; não há margem para paradas longas.
+		- **Conclusão**: A governança e a transparência agora se somam às questões éticas e regulatórias como uma exigência prática de negócios. Hoje, para escalar o uso da IA com segurança, ter uma governança completa deixou de ser opção e tornou-se obrigatório.
 ## Agentes de IA (AI Agents & Multi-Agents)
 
 - **Conceito & Função principal**
