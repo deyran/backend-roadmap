@@ -22,6 +22,25 @@ Some people think that DI is only relevant for supporting unit testing. This isn
 Even if you don’t write unit tests (if you don’t, you should start now), DI is still relevant because of all the other benefits it offers. Claiming that DI is only relevant for supporting unit testing is like claiming that it’s only relevant for supporting late binding. Figure 1.2 shows that although this is a different view, it’s a view as narrow as figure 1.1. In this book, we’ll do our best to show you the whole picture.
 
 [...]
+## An abstract Factory On Steroids
 
+Perhaps the most dangerous fallacy is that DI involves some sort of general-purpose Abstract Factory that you can use to create instances of the Dependencies needed in your applications.
+
+> [!abstract] Abstract Factory
+> An Abstract Factory is typically an ABSTRACTION that contains multiple methods, where each method allows the creation of an object of a certain kind.
+>
+> A typical use case for the Abstract Factory pattern is for user interface (UI) toolkits or client applications that must be run on multiple platforms. To achieve a high degree of code reusability on all platforms, you could, for example, define an `IUIControlFactory` ABSTRACTION that allows the creation of certain kinds of controls like text boxes and buttons for consumers:
+>
+> ```csharp
+> public interface IUIControlFactory
+> {
+>     IButton CreateButton();
+>     ITextBox CreateTextBox();
+> }
+> ```
+>
+> For each operating system (OS), you could have a different implementation of this `IUIControlFactory`. In this case, there are only two factory methods, but depending on the application or toolkit, there could be many more. An important point to note is that an Abstract Factory specifies a predefined list of factory methods.
+
+In the introduction to this chapter, we wrote that “collaborating classes *should rely on*...”
 
 
